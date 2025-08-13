@@ -1,0 +1,12 @@
+{
+  "name": "Sebastian Jose | Full Stack Developer",
+  "short_name": "Sebastian",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/favicon.ico", "sizes": "48x48 72x72 96x96 128x128 256x256", "type": "image/x-icon" }
+  ]
+}

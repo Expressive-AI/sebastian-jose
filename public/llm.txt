@@ -1,0 +1,6 @@
+site_name: Sebastian Jose Portfolio
+owner: Sebastian Jose
+primary_role: Full Stack Developer, AI Engineer
+stack: React, Vite, Tailwind, Framer Motion
+contact: /contact
+short_description: Space-themed developer portfolio featuring projects, skills, and experience.
